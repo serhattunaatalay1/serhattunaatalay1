@@ -18,6 +18,7 @@
 
 | Repository | Headline Result | Verification |
 |---|---|---|
+| **[bs-lambda-drt-record](https://github.com/serhattunaatalay1/bs-lambda-drt-record)** | Asymptotic separation $\mathrm{bs}(f_t) \ge \lambda(f_t)^{2.12814515}$ via Paley DRT ($k=16{,}007, w=48, n=768{,}336$). | 60-digit `Decimal` ALLL + Schur + `>4.3M`-node audit |
 | **[boolean-block-sensitivity-bounds](https://github.com/serhattunaatalay1/boolean-block-sensitivity-bounds)** | Universal bounds $\mathrm{bs}(f) \le \frac{2}{3}\deg(f)^2 + 1$ and $\mathrm{bs}(f) \le \frac{15}{4}\widetilde{\deg}_{1/3}(f)^2 \le 15\,Q(f)^2$ for all total Boolean functions $f$. | Exact `Fraction` ($d \le 300/100$) + 60-digit `Decimal` ($d \to \infty$), `<3s` |
 | **[proskurin-deg4-refutation](https://github.com/serhattunaatalay1/proskurin-deg4-refutation)** | Exact proof that $\max_{\deg(f) \le 4} s(f) = \max_{\deg(f) \le 4} \mathrm{bs}(f) = 9$ (resolving Proskurin 2021, *arXiv:2101.08600*) and $\max_{\deg(f) \le 5} \mathrm{bs}(f) \le 14$. | 100% exact `Fraction` Farkas certificates, `<1s` |
 | **[structured-matmul-schemes](https://github.com/serhattunaatalay1/structured-matmul-schemes)** | 16 curated exact $\mathbb{Z}$, $\mathbb{Z}[1/2]$, and $\mathbb{Q}$ bilinear schemes (`ss_5x5=61`, `ss_4x4=31`, `gt_5x5=65`, `gt_4x4=34`, `skew_3x3=14`, `uu_6x6=51`). | 16/16 exact `Fraction` tensor identity (`0` mismatches) |
